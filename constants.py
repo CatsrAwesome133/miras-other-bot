@@ -25,8 +25,12 @@ FUN = [
     "Has the fish committed any assault today?",
     "Who are we blaming for our problems today..."
 ]
+
 THANKS = ["ty storyteller", "thanks storyteller", "thanks bot", "ty bot", "thanks", "ty"]
 YOURE_WELCOME = ["You are very welcome!", "Thank *you* for the brilliant poem.", ":D"]
+
+STOOOP = ['bot stop', 'bot shut', 'storteller stop', 'storteller shut', 'bot no']
+OUCH = ['Hey!', 'Ouch.', 'That was mean.', 'Hmm. I think not.', 'You first!']
 
 INTRO = ["who are you bot", "who are you storyteller", "what's the bot for", "whats the bot for", "what is the bot for", "hello storyteller", "!intro", "!about"]
 temp = ["Hello! I am the Singer-Storyteller, but you can just call me Storyteller. Or Haiku, if you would like an in-joke!\n",

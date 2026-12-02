@@ -180,6 +180,15 @@ async def on_message(message):
             await message.channel.send(r.choice(YOURE_WELCOME))
     except NameError:
         pass
+    # on the other hand my server hates him
+    if last_status == 'h' and any (i in message.content.lower() for i in STOOOP):
+        await message.channel.send(r.choice(OUCH))
+    global this
+    try:
+        if this.author == client.user and any (i in message.content.lower() for i in STOOOP):
+            await message.channel.send(r.choice(OUCH))
+    except NameError:
+        pass
     this = message
     
     # haiku detector
