@@ -459,6 +459,7 @@ async def oh_no_a_bug(
             f.write(content)
             f.write('\n')
         message = 'Written!'
+        print(f'Wrote a bug report: {title}')
     except FileNotFoundError:
         message = 'Sorry that broke! Tell the author to add the markdown file already.'
     

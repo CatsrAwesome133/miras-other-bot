@@ -63,6 +63,10 @@ c_full = {
     "stone": [6.3503, "kilograms"] #kg
 }
 c_all = [c, c_full]
+SYLLABLES_OVERRIDE = {
+    'couldnt': 2,
+    'placeholder': 3,
+}
 
 # other stuff
 def give_msg_back(user):
