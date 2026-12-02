@@ -12,6 +12,7 @@
 - ~~what time is it in pharloom good sir~~ $\color{green}{\text{DONE}}$
 - ~~per-server settings w/ db~~ $\color{green}{\text{DONE}}$
 - name randomizer (like a wheel)
+- reply to "stop" or "shut up" messages from the server
 
 ## Haiku
 - ~~detect total syllables~~ $\color{green}{\text{DONE}}$
