@@ -1,7 +1,7 @@
 # Mira's Other Bot 
 (aka Storyteller - it comes from the previous name "Haiku" and an OC of mine)
 
-## $\color{red}{\text{THE BOT IS CURRENTLY DOWN TO FIX SOME BUGS}}$
+## $\color{green}{\text{Back online!!}}$
 
 A discord bot that detects haikus and argues with you (sometimes). Contains random features like highly unreliable unit conversions and coin flipping (in binary)!
 

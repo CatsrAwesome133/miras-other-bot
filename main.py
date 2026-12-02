@@ -183,7 +183,6 @@ async def on_message(message):
     # on the other hand my server hates him
     if last_status == 'h' and any (i in message.content.lower() for i in STOOOP):
         await message.channel.send(r.choice(OUCH))
-    global this
     try:
         if this.author == client.user and any (i in message.content.lower() for i in STOOOP):
             await message.channel.send(r.choice(OUCH))
