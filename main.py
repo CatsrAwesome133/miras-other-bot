@@ -435,6 +435,34 @@ async def not_even_a_compass(
     """Really though?"""
     await interaction.response.send_message('No.', ephemeral=False)
 
+# for quick bug reporting (I still suggest adding an issue to github tho)
+@client.tree.command()
+@app_commands.describe(
+    title='Title of the report',
+    content='Content! Markdown works. New lines do not.',
+    invis='Make the message send to only you'
+)
+async def oh_no_a_bug(
+    interaction: discord.Interaction,
+    title: str,
+    content: str,
+    invis: Optional[bool],
+):
+    """Aaah don't bite me"""
+
+    if not invis:
+        invis = False
+
+    try:
+        with open('issues.md', 'a') as f:
+            f.write(f'# {title}\n')
+            f.write(content)
+            f.write('\n')
+        message = 'Written!'
+    except FileNotFoundError:
+        message = 'Sorry that broke! Tell the author to add the markdown file already.'
+    
+    await interaction.response.send_message(message, ephemeral=invis)
 
 
 ##########################################################################################

@@ -41,11 +41,15 @@ def haiku_phrase(phrase):
             temp = "".join([c for c in word if c.isalpha()])
             try:
                 syllables += get_syllables(temp)
+                print('with nltk:', temp, get_syllables(temp))
             except TypeError:
                 # fallback with syllables
                 syllables += s.estimate(temp)
-            if syllables in [5, 12, 17, 18]:
+                print('with syllables:', temp, s.estimate(temp))
+            if syllables in [5, 12, 17]:
                 bar.append(counter)
+            if syllables >= 18:
+                return False, ""
 
     if len(bar) == 3:
         print("Yep haiku")
@@ -63,9 +67,14 @@ if __name__ == '__main__':
 
     print(s.estimate("ajdfnglb"))
 
+    '''
     print(haiku_phrase("and today i had a cake"))
     print(haiku_phrase("An old silent pond,\nA frog jumps into the pond,\nSplash! Silence again. ajdfnglb"))
     print(haiku_phrase("An old silent, ponder frog jumps into the pond, Splash! Silence again."))
     print(haiku_phrase("also can't believe the\nplaceholder name is now like official"))
     print(haiku_phrase("For today like I said, that split cost us around 1m and like 25~ seconds, we could've gotten a lower time, especially with 0 home delay."))
+    '''
+
+    print(haiku_phrase("Don’t think I’ll be here this reset, arrived late from the party and a 3 hour long movie, so have not slept . :sukiBedge: "))
+    print(haiku_phrase('A FEW MINS TURNED INTO AN HOUR CAUSE I COULDNT FIND A RIDE HOME AT THIS HOUR '))
     #print(get_syllables("".join([char for char in text if char.isalpha()])))
